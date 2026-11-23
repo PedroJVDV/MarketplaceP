@@ -1,23 +1,18 @@
 package com.pedrojvdv.marketplace.service.Discount;
 
 import com.pedrojvdv.marketplace.database.model.Discount.DiscountEntity;
-import com.pedrojvdv.marketplace.database.model.Order.OrderEntity;
 import com.pedrojvdv.marketplace.database.repository.Discount.DiscountSelectionProjection;
 import com.pedrojvdv.marketplace.database.repository.Discount.IDiscountRepository;
-import com.pedrojvdv.marketplace.database.repository.Product.IProductRepository;
 import com.pedrojvdv.marketplace.dto.Discount.DiscountDto;
-import com.pedrojvdv.marketplace.dto.Order.OrderDto;
-import com.pedrojvdv.marketplace.dto.Product.ProductDto;
 import com.pedrojvdv.marketplace.enums.Discount.DiscountActive;
 import com.pedrojvdv.marketplace.exception.NotFoundException;
+import com.pedrojvdv.marketplace.exception.BadRequestException;
 import lombok.RequiredArgsConstructor;
 
-import org.apache.coyote.BadRequestException;
-import org.springframework.http.HttpStatus;
+
 import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
-import org.springframework.web.bind.annotation.ResponseStatus;
 
 import java.math.BigDecimal;
 import java.util.List;
