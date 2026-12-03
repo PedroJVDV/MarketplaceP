@@ -1,6 +1,6 @@
-package com.pedrojvdv.marketplace.service.Auth;
+package com.pedrojvdv.marketplace.service.auth;
 
-import com.pedrojvdv.marketplace.database.model.User.UserEntity;
+import com.pedrojvdv.marketplace.database.model.user.UserEntity;
 import com.pedrojvdv.marketplace.exception.BadRequestException;
 import org.springframework.security.core.Authentication;
 import org.springframework.security.core.context.SecurityContextHolder;

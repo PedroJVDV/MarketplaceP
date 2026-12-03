@@ -1,8 +1,6 @@
-package com.pedrojvdv.marketplace.service.Auth;
+package com.pedrojvdv.marketplace.service.auth;
 
-import com.pedrojvdv.marketplace.database.model.User.UserEntity;
-import com.pedrojvdv.marketplace.database.repository.User.IUserRepository;
-import lombok.AllArgsConstructor;
+import com.pedrojvdv.marketplace.database.repository.user.IUserRepository;
 import lombok.RequiredArgsConstructor;
 import org.jspecify.annotations.NullMarked;
 import org.springframework.security.core.userdetails.UserDetails;

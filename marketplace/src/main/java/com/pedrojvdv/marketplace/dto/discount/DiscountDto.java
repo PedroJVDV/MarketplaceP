@@ -1,13 +1,12 @@
-package com.pedrojvdv.marketplace.dto.Discount;
+package com.pedrojvdv.marketplace.dto.discount;
 
 
-import com.pedrojvdv.marketplace.enums.Discount.DiscountActive;
+import com.pedrojvdv.marketplace.enums.discount.DiscountActive;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
 import lombok.*;
 
 import java.math.BigDecimal;
-import java.util.Set;
 
 @Getter
 @Setter

@@ -4,7 +4,7 @@ import com.pedrojvdv.marketplace.dto.auth.AuthenticationDto;
 import com.pedrojvdv.marketplace.dto.auth.LoginResponseDto;
 import com.pedrojvdv.marketplace.dto.auth.RegisterRequestDto;
 
-import com.pedrojvdv.marketplace.service.Auth.AuthService;
+import com.pedrojvdv.marketplace.service.auth.AuthService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;

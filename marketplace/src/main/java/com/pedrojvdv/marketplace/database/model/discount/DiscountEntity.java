@@ -1,9 +1,9 @@
-package com.pedrojvdv.marketplace.database.model.Discount;
+package com.pedrojvdv.marketplace.database.model.discount;
 
-import com.pedrojvdv.marketplace.database.model.Order.OrderEntity;
-import com.pedrojvdv.marketplace.database.model.Product.ProductEntity;
-import com.pedrojvdv.marketplace.database.model.Sale.SaleEntity;
-import com.pedrojvdv.marketplace.enums.Discount.DiscountActive;
+import com.pedrojvdv.marketplace.database.model.order.OrderEntity;
+import com.pedrojvdv.marketplace.database.model.product.ProductEntity;
+import com.pedrojvdv.marketplace.database.model.sale.SaleEntity;
+import com.pedrojvdv.marketplace.enums.discount.DiscountActive;
 import jakarta.persistence.*;
 import lombok.*;
 

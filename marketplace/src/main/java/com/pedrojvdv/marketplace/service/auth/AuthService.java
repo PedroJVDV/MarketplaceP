@@ -1,11 +1,11 @@
-package com.pedrojvdv.marketplace.service.Auth;
+package com.pedrojvdv.marketplace.service.auth;
 
-import com.pedrojvdv.marketplace.database.model.User.UserEntity;
-import com.pedrojvdv.marketplace.database.repository.User.IUserRepository;
+import com.pedrojvdv.marketplace.database.model.user.UserEntity;
+import com.pedrojvdv.marketplace.database.repository.user.IUserRepository;
 import com.pedrojvdv.marketplace.dto.auth.AuthenticationDto;
 import com.pedrojvdv.marketplace.dto.auth.LoginResponseDto;
 import com.pedrojvdv.marketplace.dto.auth.RegisterRequestDto;
-import com.pedrojvdv.marketplace.enums.User.UserRole;
+import com.pedrojvdv.marketplace.enums.user.UserRole;
 import com.pedrojvdv.marketplace.service.token.TokenService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;

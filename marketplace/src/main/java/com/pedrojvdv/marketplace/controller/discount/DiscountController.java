@@ -1,11 +1,10 @@
 package com.pedrojvdv.marketplace.controller.discount;
 
-import com.pedrojvdv.marketplace.database.model.Discount.DiscountEntity;
-import com.pedrojvdv.marketplace.database.repository.Discount.DiscountSelectionProjection;
-import com.pedrojvdv.marketplace.dto.Discount.DiscountDto;
-import com.pedrojvdv.marketplace.enums.Discount.DiscountActive;
+import com.pedrojvdv.marketplace.database.repository.discount.DiscountSelectionProjection;
+import com.pedrojvdv.marketplace.dto.discount.DiscountDto;
+import com.pedrojvdv.marketplace.enums.discount.DiscountActive;
 import com.pedrojvdv.marketplace.exception.NotFoundException;
-import com.pedrojvdv.marketplace.service.Discount.DiscountService;
+import com.pedrojvdv.marketplace.service.discount.DiscountService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.apache.coyote.BadRequestException;
