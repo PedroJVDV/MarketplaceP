@@ -1,10 +1,10 @@
 package com.pedrojvdv.marketplace.controller.wishList;
 
 
-import com.pedrojvdv.marketplace.dto.Wish.WishListAdminResponseDto;
-import com.pedrojvdv.marketplace.dto.Wish.WishListCrudResponseDto;
-import com.pedrojvdv.marketplace.dto.Wish.WishListResponseDto;
-import com.pedrojvdv.marketplace.service.Wish.WishListService;
+import com.pedrojvdv.marketplace.dto.wish.WishListAdminResponseDto;
+import com.pedrojvdv.marketplace.dto.wish.WishListCrudResponseDto;
+import com.pedrojvdv.marketplace.dto.wish.WishListResponseDto;
+import com.pedrojvdv.marketplace.service.wish.WishListService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
@@ -12,7 +12,6 @@ import org.springframework.validation.annotation.Validated;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
-import java.util.Optional;
 
 @RestController
 @RequestMapping("/v1/wishlist")

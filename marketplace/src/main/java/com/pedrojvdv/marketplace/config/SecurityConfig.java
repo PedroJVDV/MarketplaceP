@@ -1,6 +1,6 @@
 package com.pedrojvdv.marketplace.config;
 
-import com.pedrojvdv.marketplace.enums.User.UserRole;
+import com.pedrojvdv.marketplace.enums.user.UserRole;
 import com.pedrojvdv.marketplace.security.SecurityFilter;
 import lombok.RequiredArgsConstructor;
 import org.springframework.context.annotation.Bean;

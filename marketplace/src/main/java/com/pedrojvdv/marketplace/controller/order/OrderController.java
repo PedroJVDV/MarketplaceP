@@ -1,10 +1,9 @@
 package com.pedrojvdv.marketplace.controller.order;
 
-import com.pedrojvdv.marketplace.dto.Order.OrderDto;
-import com.pedrojvdv.marketplace.dto.Order.OrderResponseDto;
-import com.pedrojvdv.marketplace.dto.Order.OrderUpdateDto;
+import com.pedrojvdv.marketplace.dto.order.OrderDto;
+import com.pedrojvdv.marketplace.dto.order.OrderUpdateDto;
 import com.pedrojvdv.marketplace.exception.NotFoundException;
-import com.pedrojvdv.marketplace.service.Order.OrderService;
+import com.pedrojvdv.marketplace.service.order.OrderService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.format.annotation.DateTimeFormat;
@@ -15,7 +14,6 @@ import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.validation.annotation.Validated;
 import org.springframework.web.bind.annotation.*;
 
-import java.time.LocalDateTime;
 import java.time.LocalTime;
 import java.util.List;
 

@@ -1,11 +1,11 @@
 package com.pedrojvdv.marketplace.controller.user;
 
-import com.pedrojvdv.marketplace.dto.User.UserAdminResponseDto;
-import com.pedrojvdv.marketplace.dto.User.UserPasswordChangerDto;
-import com.pedrojvdv.marketplace.enums.User.UserRole;
+import com.pedrojvdv.marketplace.dto.user.UserAdminResponseDto;
+import com.pedrojvdv.marketplace.dto.user.UserPasswordChangerDto;
+import com.pedrojvdv.marketplace.enums.user.UserRole;
 import com.pedrojvdv.marketplace.exception.BadRequestException;
 import com.pedrojvdv.marketplace.exception.NotFoundException;
-import com.pedrojvdv.marketplace.service.User.UserService;
+import com.pedrojvdv.marketplace.service.user.UserService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.validation.annotation.Validated;

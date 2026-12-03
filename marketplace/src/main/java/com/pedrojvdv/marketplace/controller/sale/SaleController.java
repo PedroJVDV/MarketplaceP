@@ -1,15 +1,14 @@
 package com.pedrojvdv.marketplace.controller.sale;
 
 
-import com.pedrojvdv.marketplace.dto.Sale.SaleDto;
-import com.pedrojvdv.marketplace.dto.Sale.SaleResponseDto;
+import com.pedrojvdv.marketplace.dto.sale.SaleDto;
+import com.pedrojvdv.marketplace.dto.sale.SaleResponseDto;
 import com.pedrojvdv.marketplace.exception.NotFoundException;
-import com.pedrojvdv.marketplace.service.Sale.SaleService;
+import com.pedrojvdv.marketplace.service.sale.SaleService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.format.annotation.DateTimeFormat;
 import org.springframework.http.HttpStatus;
-import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.validation.annotation.Validated;
 import org.springframework.web.bind.annotation.*;
 

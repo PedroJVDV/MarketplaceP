@@ -1,10 +1,10 @@
 package com.pedrojvdv.marketplace.controller.product;
 
-import com.pedrojvdv.marketplace.dto.Product.ProductDto;
-import com.pedrojvdv.marketplace.dto.Product.ProductResponseDto;
+import com.pedrojvdv.marketplace.dto.product.ProductDto;
+import com.pedrojvdv.marketplace.dto.product.ProductResponseDto;
 import com.pedrojvdv.marketplace.exception.BadRequestException;
 import com.pedrojvdv.marketplace.exception.NotFoundException;
-import com.pedrojvdv.marketplace.service.Product.ProductService;
+import com.pedrojvdv.marketplace.service.product.ProductService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
@@ -14,7 +14,6 @@ import org.springframework.web.bind.annotation.*;
 
 import java.math.BigDecimal;
 import java.util.List;
-import java.util.UUID;
 
 @RestController
 @RequestMapping("/v1/product")
